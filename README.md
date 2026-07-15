@@ -1,5 +1,7 @@
 # riceliker home page
 
+I have a dev.io account. The name is same.
+
 ## My Favourite Programming Languages
 0. PWScript (I'm father of PWScript.)
 1. Rust (The Genshin Impact in Programming Languages) ![Rust](https://img.shields.io/badge/-Rust-e33b26?logo=Rust)
